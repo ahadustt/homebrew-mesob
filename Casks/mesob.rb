@@ -3,8 +3,8 @@
 # github.com/ahadustt/homebrew-mesob as Casks/mesob.rb (the same repo hosts the release assets).
 # Users: brew install --cask ahadustt/mesob/mesob
 cask "mesob" do
-  version "0.3.1"
-  sha256 "554ff196d431cfc56dd57538661e54342e8a0dc6dbd0a3d4bd6bf3be47dd5276"
+  version "0.3.2"
+  sha256 "0c8b70ab960343bf004a89cb475fe57587980c99391a2b8d252aaf4cc15d2c09"
 
   url "https://github.com/ahadustt/homebrew-mesob/releases/download/v#{version}/Mesob-#{version}-arm64.dmg"
   name "Mesob"
